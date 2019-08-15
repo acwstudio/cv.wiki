@@ -3,3 +3,6 @@
 В меню справа ссылки на пояснительные статьи. 
 
 Welcome
+
+Login:     user@user.loc
+password:  12345678
